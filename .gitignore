@@ -1,0 +1,82 @@
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+python.exe
+pythonw.exe
+pip-log.txt
+pip-delete-this-directory.txt
+pip-selfcheck.json
+.pytest_cache/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pyre/
+.pytype/
+
+*.log
+*.sqlite3
+*.db
+
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Vim
+[._]*.swp
+[._]*.swo
+*.un~
+Session.vim
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+/.org-id-locations
+*_flymake.*
+*_flycheck.*
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / IntelliJ
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Atom
+.atom/
+
+# Backup files
+*.bak
+*.tmp
+
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+*.spec
